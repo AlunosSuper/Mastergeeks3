@@ -1,0 +1,22 @@
+
+
+/* Estilo para o título principal */
+h1 {
+  color: #646cff;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  
+}
+
+/* Estilo para o nome que eles adicionaram */
+h2 {
+  color: #ff4646;
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* Estilo para o parágrafo */
+p {
+  color: #555;
+  
+}
